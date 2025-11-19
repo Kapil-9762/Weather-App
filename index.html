@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="container">
+
+        <!-- search box -->
+        <div class="search_div">
+         <form class="weather_search">
+             <i class="fa-solid fa-magnifying-glass"></i>
+             <input class="inputCityName"type="text" placeholder="Search city name">
+         </form>
+         <p class="search_error">Error: API/City not found</p>
+        </div>
+
+        <!-- weather main data -->
+        <div class="weather_body">
+            <h2 class="city_name">Gonda, India</h2>
+            <p class="weather_date_time">Tuesday, 16 September 2025 17:3</p>
+            <div class="weather_data">
+                <div class="weather_icon"></div>
+                <p class="weather_forcast">clear</p>
+            </div>
+            <p class="weather_temprature">37&#176</p>
+            <div class="weather_minmax">
+                <p class="min">min:37&#176</p>
+                <p class="max">max:37&#176</p>
+            </div>
+        </div>
+
+        <!-- waether extra data -->
+         <div class="weather_info">
+            <div class="weather_cards">
+                <i class="fa-solid fa-temperature-full"></i>
+                <div class="feels_like">
+                    <p>Feels Like</p>
+                    <p class="weather_feelsLike">...</p>
+                </div>
+            </div>
+            <div class="weather_cards">
+                <i class="fa-solid fa-droplet"></i>
+                <div class="humidity">
+                    <p>Humanity</p>
+                    <p class="w_humidity">...</p>
+                </div>
+            </div>
+            <div class="weather_cards">
+                <i class="fa-solid fa-wind"></i>
+                <div class="wind">
+                    <p>Wind</p>
+                    <p class="w_wind">...</p>
+                </div>
+            </div>
+            <div class="weather_cards">
+                <i class="fa-solid fa-gauge"></i>
+                <div class="pressure">
+                    <p>Pressure</p>
+                    <p class="w_pressure">...</p>
+                </div>
+            </div>
+         </div>
+
+    </section>
+    <script src="weather.js"></script>
+</body>
+</html>
